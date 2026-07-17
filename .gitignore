@@ -1,0 +1,12 @@
+# Large media files can exceed GitHub's 100MB limit (see Task 1's
+# push error for why this matters). If any artifact is large, either
+# use Git LFS or host it externally and link to it in README.md instead
+# of committing it directly. Uncomment below if needed:
+# artifacts/*.mp4
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+.vscode/
